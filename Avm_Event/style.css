@@ -1,0 +1,326 @@
+.text-center h1{
+color:white;
+font-weight:bold;
+text-shadow:
+0 0 5px #ff0000,
+0 0 10px #ff0000,
+0 0 20px #ff0000;
+}
+
+.text-center h4{
+color:white;
+text-shadow:
+0 0 3px #ff0000,
+0 0 8px #ff0000;
+}
+
+.text-center p{
+color:white;
+text-shadow:
+0 0 3px #ff0000;
+}
+
+.btn-primary:hover{
+box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+transform: scale(1.05);
+transition: 0.3s;
+}
+
+.btn-primary{
+transition:0.3s;
+}
+
+.btn-primary:hover{
+box-shadow:0 0 10px #ff0000,0 0 20px #ff0000;
+transform:scale(1.05);
+}
+
+.navbar a:hover{
+color:#ff0000 !important;
+text-shadow:0 0 5px #ff0000;
+}
+
+.booking-form{
+background: rgba(0,0,0,0.7);
+padding:30px;
+border-radius:10px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea{
+background:transparent;
+color:rgb(72, 68, 68);
+border:1px solid red;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus{
+box-shadow:0 0 10px red;
+border-color:red;
+}
+
+body{
+background-image: url("images/booking-bg.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+.gallery-page{
+background: url("images/gallery-bg.jpg") no-repeat center center/cover;
+background-size:cover;
+background-position:center;
+height:800px;
+}
+
+.gallery-box{
+overflow:hidden;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+.gallery-box img{
+width:100%;
+height:250px;
+object-fit:cover;
+transition:0.4s;
+border-radius:10px;
+}
+
+.gallery-box:hover img{
+transform:scale(1.1);
+}
+
+.gallery-title{
+text-align:center;
+color:white;
+margin-bottom:30px;
+text-shadow:0 0 10px red;
+}
+.container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.about-page{
+background: url("images/about-bg.jpg") no-repeat center center/cover;
+background-size:cover;
+background-position:center;
+height:800px;
+}
+
+.about-container{
+max-width:800px;
+margin:120px auto; /*pushes the container down from the top*/
+background:rgba(0,0,0,0.6);
+padding:50px;
+border-radius:20px;
+color:white;
+text-align:center;
+box-shadow:0 0 20px red;
+}
+
+.about-title{
+font-size:36px;
+margin-bottom:20px;
+text-shadow:0 0 10px red;
+}
+
+.about-text{
+font-size:18px;
+line-height:1.7;
+margin-bottom:15px;
+}
+
+.contact-page{
+background:url("images/contact-bg.jpg") no-repeat center center/cover;
+background-size:cover;
+background-position:center;
+height:800px;
+}
+
+.contact-container{
+width:800px;
+margin:120px auto; /*pushes the container down from the top*/
+background:rgba(0,0,0,0.6);
+padding:40px;
+border-radius:10px;
+text-align:center;
+color:white;
+box-shadow:0 0 20px red;
+}
+
+.contact-title{
+margin-bottom:25px;
+text-shadow:0 0 10px red;
+}
+
+.contact-details h2{
+margin-bottom:15px;
+color:#ff4d4d;
+}
+
+.contact-details p{
+font-size:18px;
+margin:10px 0;
+}
+
+/* LOGIN BACKGROUND */
+
+.login-bg{
+height:100vh;
+background:linear-gradient(rgba(0, 0, 0, 0.6),rgba(0,0,0,0.7)),
+url("images/login-bg.jpg");
+background-size:cover;
+background-position:center;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Center only login box */
+
+.login-box{
+width:400px;
+padding:40px;
+border-radius:15px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+box-shadow:0 0 30px rgba(0,0,0,0.5);
+text-align:center;
+color:white;
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+/* TITLE */
+
+.login-title{
+font-size:32px;
+font-weight:bold;
+margin-bottom:5px;
+}
+
+.login-sub{
+font-size:14px;
+margin-bottom:25px;
+color:#ddd;
+}
+
+/* INPUTS */
+
+.input-group input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+/* BUTTON */
+
+.login-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#ff004c,#ff7300);
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px red;
+}
+
+/* REGISTER TEXT */
+
+.register-text{
+margin-top:15px;
+font-size:14px;
+}
+
+.register-text a{
+color:#ffcc00;
+text-decoration:none;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* REGISTER CARD */
+
+.register-box{
+width:420px;
+padding:40px;
+border-radius:15px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+box-shadow:0 0 30px rgba(0,0,0,0.6);
+text-align:center;
+color:white;
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+
+.register-box input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+.register-box button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.register-box button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #0072ff;
+}
+
+.user-icon{
+width:40px;
+height:40px;
+background:#46085b;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+margin-left:10px;
+}
